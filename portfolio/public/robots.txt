@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alisulmanpro.vercel.app/sitemap.xml
