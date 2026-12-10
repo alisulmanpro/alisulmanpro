@@ -5,7 +5,7 @@
 </p>
 
 <h1 align="center">Hi 👋, I'm Ali Sulman</h1>
-<h3 align="center">Full-Stack AI Developer from Pakistan — I build AI-powered web apps with Next.js, FastAPI &amp; Python ML</h3>
+<h3 align="center">Full-Stack AI Developer from Pakistan — AI Agents, RAG Chatbots &amp; AI-powered web apps with Next.js, FastAPI &amp; Python</h3>
 
 <p align="center">
   <img src="assets/typing.svg" width="700" alt="Ali Sulman: Full-Stack AI Developer, Next.js frontends, FastAPI and Django backends, Machine Learning" />
@@ -45,7 +45,7 @@
 
 <img align="right" src="assets/about.svg" width="460" alt="Animated code editor introducing Ali Sulman" />
 
-I'm **Ali Sulman** (`alisulmanpro`), a **full-stack AI developer** who turns ideas into production-ready products — from data pipelines and ML models to fast, modern web apps.
+I'm **Ali Sulman** (`alisulmanpro`), a **Full-Stack AI Developer** from Pakistan building **AI agents**, **RAG chatbots** and AI-powered web apps with Next.js, FastAPI and Python — from data pipelines and ML models to production-ready products.
 
 - 🏢 **Junior Software Engineer** at **Pakistan Artificial Intelligence Lab**
 - 🤖 Building ML systems and deploying them as real-time **FastAPI** services
