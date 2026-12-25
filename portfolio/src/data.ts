@@ -7,6 +7,7 @@ export const profile = {
   location: 'Punjab, PK',
   timeZone: 'Asia/Karachi',
   email: 'alisulmanpro1470@gmail.com',
+  cv: '/Ali_Sulman_CV.pdf',
   intro:
     "I'm Ali — a full-stack AI developer at Pakistan Artificial Intelligence Lab. I train ML models in Python, serve them with FastAPI, ship them in Next.js, and teach web development.",
   whatsapp:
