@@ -28,6 +28,9 @@ export function Contact() {
           <a className="btn" href={profile.whatsapp} target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>
         </Magnetic>
         <Magnetic>
+          <a className="btn" href={profile.cv} download="Ali_Sulman_CV.pdf">Download CV ↓</a>
+        </Magnetic>
+        <Magnetic>
           <a className="btn" href={profile.links.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
         </Magnetic>
       </motion.div>

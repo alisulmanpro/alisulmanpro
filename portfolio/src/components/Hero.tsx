@@ -92,6 +92,11 @@ export function Hero({ ready }: { ready: boolean }) {
             </a>
           </Magnetic>
           <Magnetic>
+            <a className="btn" href={profile.cv} download="Ali_Sulman_CV.pdf">
+              Download CV ↓
+            </a>
+          </Magnetic>
+          <Magnetic>
             <a className="btn" href={profile.links.github} target="_blank" rel="noopener noreferrer">
               GitHub ↗
             </a>
