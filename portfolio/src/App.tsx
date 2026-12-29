@@ -2,6 +2,8 @@ import { AnimatePresence, MotionConfig, motion, useScroll, useSpring } from 'fra
 import Lenis from 'lenis';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { About } from './components/About';
+import { Certificates } from './components/Certificates';
+import { Clients } from './components/Clients';
 import { Contact } from './components/Contact';
 import { Cursor } from './components/Cursor';
 import { Hero } from './components/Hero';
@@ -83,8 +85,10 @@ export default function App() {
         <Marquee />
         <Stats />
         <Work />
+        <Clients />
         <About />
         <Teaching />
+        <Certificates />
       </main>
       <Contact />
     </MotionConfig>
