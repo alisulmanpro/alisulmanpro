@@ -1,3 +1,4 @@
+import { motion } from 'framer-motion';
 import { certificates } from '../data';
 import { Reveal } from './Reveal';
 import { SplitText } from './SplitText';
@@ -15,12 +16,16 @@ export function Certificates() {
       </Reveal>
       <ul className="certs">
         {certificates.map((c, i) => (
-          <Reveal key={c.name} delay={i * 0.06} y={20}>
-            <li>
-              <span>{c.name}</span>
-              <span className="mono">{c.by}</span>
-            </li>
-          </Reveal>
+          <motion.li
+            key={c.name}
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: '0px 0px -8% 0px' }}
+            transition={{ duration: 0.8, delay: i * 0.06, ease: [0.2, 0.8, 0.2, 1] }}
+          >
+            <span>{c.name}</span>
+            <span className="mono">{c.by}</span>
+          </motion.li>
         ))}
       </ul>
     </section>
