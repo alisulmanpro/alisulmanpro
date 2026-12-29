@@ -62,6 +62,7 @@ export const moreProjects = [
 export const timeline = [
   { when: 'Jul 2025 — Now', role: 'Junior Software Engineer', where: 'Pakistan Artificial Intelligence Lab, Narowal' },
   { when: 'Oct 2024 — Jun 2025', role: 'DPE', where: 'Systems Private Limited, Lahore' },
+  { when: 'Oct 2023 — Now', role: 'Full-Stack Developer', where: 'Freelance and independent projects' },
   { when: 'Education', role: 'BS Software Engineering', where: 'Virtual University of Pakistan' },
 ];
 
@@ -84,4 +85,23 @@ export const teachingTopics = [
   'Deep Learning',
   'RAG Integration',
   'AI Integration',
+];
+
+export const clientWork = [
+  { name: 'MD Healthcare', kind: 'Website project', url: 'https://mdhealthclinicmarlton.com' },
+  { name: 'Live Atrium', kind: 'SEO and optimisation', url: 'https://liveatrium.com' },
+  { name: 'Abdul Waheed & Sons LLC', kind: 'Website project', url: 'https://awsonsllc.com' },
+  { name: 'FTS Technologies', kind: 'Website project', url: 'https://ftstechnologies.co.uk' },
+  { name: 'Pakistan AI Lab', kind: 'Website project', url: 'https://pakailab.pk' },
+  { name: 'Tax Calculator', kind: 'Web application', url: 'https://findtaxcalculator.com' },
+  { name: 'Roven Collection', kind: 'Website project', url: 'https://rovencollection.com' },
+];
+
+export const certificates = [
+  { name: 'AI Fluency Framework & Foundations', by: 'Anthropic · Jun 2026' },
+  { name: 'Introduction to Claude Cowork', by: 'Anthropic · May 2026' },
+  { name: 'Claude Code in Action', by: 'Anthropic · May 2026' },
+  { name: 'Claude Code 101', by: 'Anthropic · Apr 2026' },
+  { name: 'Claude 101', by: 'Anthropic · Apr 2026' },
+  { name: 'Advanced Web Development', by: 'PNY Training Center · Sep 2023 to Sep 2024' },
 ];

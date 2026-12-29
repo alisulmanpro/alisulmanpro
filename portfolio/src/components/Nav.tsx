@@ -6,6 +6,7 @@ import { Magnetic } from './Magnetic';
 const links = [
   { href: '#work', label: 'Work' },
   { href: '#about', label: 'About' },
+  { href: '#clients', label: 'Clients' },
   { href: '#teaching', label: 'Teaching' },
 ];
 
